@@ -20,21 +20,12 @@ npm --version
 git --version
 ```
 
-Unzip the demo and open its folder:
+Clone the demo and open its folder:
 
 ```bash
+git clone https://github.com/dassoumik/adr-demo-repo.git
 cd adr-demo-repo
 ```
-
-If you extracted the ZIP for the first time, create one Git repository at its root:
-
-```bash
-git init -b main
-git add .
-git commit -m "Add ADR demo"
-```
-
-Skip those three commands if the folder is already a Git repository. If Git needs your name and email, see [README.md](README.md).
 
 Install each module's pinned dependencies:
 
