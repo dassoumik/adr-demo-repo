@@ -1,0 +1,5 @@
+project:
+  name: Account Modernization
+  tz: America/Chicago
+  adrFolder: ./docs/adr
+  packages: []

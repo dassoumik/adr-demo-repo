@@ -1,0 +1,25 @@
+{
+  "name": "adr-demo-adrkit",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "adr:new": "adr new",
+    "adr:lint": "adr lint",
+    "adr:explain": "adr explain",
+    "adr:accept": "adr accept",
+    "adr:graph": "adr graph --format terminal",
+    "adr:queue": "adr queue",
+    "adr:lint-demo": "node scripts/governance-demo.mjs",
+    "portal:build": "node scripts/portal.mjs",
+    "portal:serve": "node scripts/portal.mjs && node scripts/serve.mjs _site 4020",
+    "api:serve": "node scripts/server.mjs",
+    "mcp:demo": "node scripts/mcp-demo.mjs"
+  },
+  "devDependencies": {
+    "@adrkit/cli": "0.20.1",
+    "@adrkit/mcp": "0.20.1"
+  }
+}
