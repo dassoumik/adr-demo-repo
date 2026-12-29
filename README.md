@@ -19,26 +19,17 @@ No account, sign-up, API key, or Docker installation is needed. The commands bel
 
 ## Quick start
 
-Download and unzip `adr-demo-repo.zip`, then open a terminal in the extracted folder. The ZIP contains the source files but no Git metadata, so initialize one repository and make an initial commit:
+Clone the repository, then open a terminal in the cloned folder:
 
 ```bash
+git clone https://github.com/dassoumik/adr-demo-repo.git
 cd adr-demo-repo
-git init -b main
-git add .
-git commit -m "Add ADR demo"
 
 cd log4brains
 npm install
 cd ../adrkit
 npm install
 cd ..
-```
-
-If Git asks for your identity before the commit, configure it once:
-
-```bash
-git config --global user.name "Your Name"
-git config --global user.email "you@example.com"
 ```
 
 Run this from the repository root to start Log4brains:
